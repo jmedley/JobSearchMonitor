@@ -2,6 +2,36 @@
 
 This page provides notes about recent releases.
 
+## 1.1.17
+
+**Released:** October 28, 2026
+
+The extension now diplays instructions for first-time installations.
+
+## 1.1.16
+
+**Released:** October 21, 2026
+
+Fixes a bug that shows help text after it's no longer needed.
+
+## 1.1.15
+
+**Released:** October 11, 2026
+
+Adds an option to control whether focus follows an open link or whether links open in a separate tab while staying on the current tab. You'll find this option at the bottom of the screen.
+
+## 1.1.14
+
+**Released:** October 5, 2026
+
+### Enhances
+
+Columns are now resizeable.
+
+### Known Issues
+
+The column resize cursor is not visible the first few times it's used. This happens after every page load or reload. The root cause is a Chrome bug that has so far eluded all attempts at a work-around.
+
 ## 1.1.13
 
 **Released:** September 28, 2026
