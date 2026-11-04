@@ -9,9 +9,11 @@ This page provides notes about recent releases.
 The control bar has been rearranged to make internationalization and accessibility easier to build. (Spanish is already supported. Accessibility remains a work in progress.) Instead of being a complete sentence, the results are now described in three separate blocks.
 
 Old:
+
 ![Existing control bar](resources/1-1-17-control-bar.png)
 
 New:
+
 ![New control bar](resources/1-1-18-control-bar.png)
 
 ## 1.1.17
