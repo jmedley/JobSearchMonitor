@@ -2,9 +2,15 @@
 
 This page provides notes about recent releases.
 
+## 1.1.19
+
+**Released:** December 2, 2026
+
+Rewrite links and help text to be less jargony and thus friendlier to non-technical folks.
+
 ## 1.1.18
 
-**Released:** November
+**Released:** November 4, 2026
 
 The control bar has been rearranged to make internationalization and accessibility easier to build. (Spanish is already supported. Accessibility remains a work in progress.) Instead of being a complete sentence, the results are now described in three separate blocks.
 
