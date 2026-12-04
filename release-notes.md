@@ -2,13 +2,15 @@
 
 This page provides notes about recent releases.
 
-## 1.1.19
+## 1.1.20
 
-**Released:** December 2, 2026
+**Released:** December 4, 2026
 
 Rewrite links and help text to be less jargony and thus friendlier to non-technical folks.
 
-## 1.1.18
+## 1.1.19
+
+**Un-released**
 
 **Released:** November 4, 2026
 
